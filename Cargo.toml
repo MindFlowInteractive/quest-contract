@@ -123,6 +123,10 @@ members = [
   "contracts/unlock_keys",
   "contracts/circuit_breaker",
   "contracts/attendance_nft",
+  "contracts/allowance_manager",
+  "contracts/community_poll",
+  "contracts/session_keys",
+  "contracts/verification_anchor",
 ]
 
 [workspace.dependencies]
