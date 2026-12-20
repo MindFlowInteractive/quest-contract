@@ -221,7 +221,7 @@ fn test_redeem_consumes_oldest_first() {
 
     let vouchers = client.get_vouchers(&holder);
     assert_eq!(vouchers.len(), 2);
-    assert_eq!(vouchers.get(0).unwrap().amount, 150); // 50 of 200 left after redeem
+    assert_eq!(vouchers.get(0).unwrap().amount, 150); // 200 − 50 consumed = 150 left
     assert_eq!(vouchers.get(1).unwrap().amount, 300); // newest untouched
 }
 
