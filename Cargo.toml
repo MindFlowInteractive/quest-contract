@@ -129,6 +129,7 @@ members = [
   "contracts/community_poll",
   "contracts/session_keys",
   "contracts/verification_anchor",
+  "contracts/vouchers",
 ]
 
 [workspace.dependencies]
